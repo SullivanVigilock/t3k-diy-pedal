@@ -1,0 +1,23 @@
+Designator,comment,Footprint
+A1,Electrosmith_Daisy_Seed_Rev4,prj_lib:Electrosmith_Daisy_Seed
+C1,100p,Capacitor_SMD:C_0603_1608Metric
+"C2,C4,C5,C12,C13,C14",470nF,Capacitor_SMD:C_0603_1608Metric
+"C3,C10,C11",100 uF,Capacitor_SMD_Wurth:CP_Wurth_WCAP-ASLI-D6.3L5.5
+"C6,C7,C8,C9",100n,Capacitor_SMD:C_0603_1608Metric
+D1,MBRS340,Diode_SMD:D_SMC
+"D2,D3,D4,D5,D6",LED,prj_lib:LED_D3.0mm_reverse
+"J2,J3",JACK_TRS_SWITCHING,"prj_lib:2T 6.35mm 14 Stereo Chassis Socket,prj_lib:3T 6.35mm 14 Stereo Chassis Socket"
+J8,Barrel_Jack_Switch,prj_lib:2 Pin DC Jack Chassis mount connector
+R1,1k,Resistor_SMD:R_0603_1608Metric
+"R2,R3,R5,R6",1M,Resistor_SMD:R_0603_1608Metric
+"R4,R9",3R3,Resistor_SMD:R_0603_1608Metric
+R7,100R,Resistor_SMD:R_0603_1608Metric
+R8,100k,Resistor_SMD:R_0603_1608Metric
+"R10,R11,R12,R13,R14",2k,Resistor_SMD:R_0603_1608Metric
+R64,10K,Resistor_SMD:R_0603_1608Metric
+"RV1,RV2,RV3,RV4,RV5,RV6",B10k,prj_lib:POT_16MM
+RV7,10k,Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical
+SW1,SW_Rotary_1x4_MP,prj_lib:Rotary Switch 3 Pole 4 Position ALPHA SR2511F
+"SW2,SW3,SW4",SW_Push_SPDT,prj_lib:2 Pin FTSW
+U2,LM78L05_TO92,prj_lib:TO-92_Inline_Wide
+U3,OPA2134,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm

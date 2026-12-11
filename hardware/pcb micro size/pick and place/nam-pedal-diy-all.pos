@@ -1,0 +1,57 @@
+### Footprint positions - created on 2026-12-09T17:34:45 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                           Package                                             PosX       PosY       Rot  Side
+RV1       B10k                          POT_16MM                                        170.1048   -82.1459  180.0000  bottom
+RV2       B10k                          POT_16MM                                        134.8138   -82.1459  180.0000  bottom
+RV3       B10k                          POT_16MM                                        170.1048  -108.7079  180.0000  bottom
+RV4       B10k                          POT_16MM                                        152.4248  -108.7079  180.0000  bottom
+RV5       B10k                          POT_16MM                                        134.8138  -108.7079  180.0000  bottom
+RV6       B10k                          POT_16MM                                        152.4248   -82.1459  180.0000  bottom
+                                                                                        147.9000   -62.8500   90.0000  top
+A1        Electrosmith_Daisy_Seed_Rev4  Electrosmith_Daisy_Seed                         127.8950  -103.2700   90.0000  top
+C1        100p                          C_0603_1608Metric                               153.9500   -93.5500  -90.0000  top
+C2        470nF                         C_0603_1608Metric                               156.4500   -92.7500    0.0000  top
+C3        100 uF                        CP_Wurth_WCAP-ASLI-D6.3L5.5                     162.8500   -69.0500   90.0000  top
+C4        470nF                         C_0603_1608Metric                               164.6500  -100.7500  180.0000  top
+C5        470nF                         C_0603_1608Metric                               128.5500   -97.2500  180.0000  top
+C6        100n                          C_0603_1608Metric                               159.4500   -76.7500    0.0000  top
+C7        100n                          C_0603_1608Metric                               159.4500   -74.8500    0.0000  top
+C8        100n                          C_0603_1608Metric                               170.1500   -71.3500    0.0000  top
+C9        100n                          C_0603_1608Metric                               169.4500   -95.6500  -90.0000  top
+C10       100 uF                        CP_Wurth_WCAP-ASLI-D6.3L5.5                     149.6500   -75.5500    0.0000  top
+C11       100 uF                        CP_Wurth_WCAP-ASLI-D6.3L5.5                     136.0500   -75.5500  180.0000  top
+C12       470nF                         C_0603_1608Metric                               156.4500   -90.8500    0.0000  top
+C13       470nF                         C_0603_1608Metric                               164.6500   -98.8500  180.0000  top
+C14       470nF                         C_0603_1608Metric                               128.5500   -95.4500  180.0000  top
+D1        MBRS340                       D_SMC                                           153.9500   -67.9500  180.0000  top
+D2        LED                           LED_D3.0mm_reverse                              170.0500  -124.9900   90.0000  top
+D3        LED                           LED_D3.0mm_reverse                              158.0500  -124.9900   90.0000  top
+D4        LED                           LED_D3.0mm_reverse                              146.0500  -124.9900   90.0000  top
+D5        LED                           LED_D3.0mm_reverse                              134.0500  -124.9900   90.0000  top
+D6        LED                           LED_D3.0mm_reverse                              123.6500   -71.8075   90.0000  top
+J3        JACK_TRS_SWITCHING            2T_6.35mm_14_Stereo_Chassis_Socket              123.6500   -93.9500   90.0000  top
+R1        1k                            R_0603_1608Metric                               159.9500   -92.7500    0.0000  top
+R2        1M                            R_0603_1608Metric                               159.9500   -94.6500    0.0000  top
+R3        1M                            R_0603_1608Metric                               159.9500   -90.8500  180.0000  top
+R4        3R3                           R_0603_1608Metric                               155.1500   -72.4500  180.0000  top
+R5        1M                            R_0603_1608Metric                               161.3500   -98.9500    0.0000  top
+R6        1M                            R_0603_1608Metric                               161.3500  -100.7500  180.0000  top
+R7        100R                          R_0603_1608Metric                               151.2500   -97.2500  180.0000  top
+R8        100k                          R_0603_1608Metric                               128.5500   -93.5500    0.0000  top
+R9        3R3                           R_0603_1608Metric                               142.9500   -75.5500  180.0000  top
+R10       2k                            R_0603_1608Metric                               170.0500  -118.4500  -90.0000  top
+R11       2k                            R_0603_1608Metric                               158.0500  -118.4500  -90.0000  top
+R12       2k                            R_0603_1608Metric                               146.0500  -118.4500  -90.0000  top
+R13       2k                            R_0603_1608Metric                               134.0500  -118.4500  -90.0000  top
+R14       2k                            R_0603_1608Metric                               123.6500   -66.3500  -90.0000  top
+R64       10K                           R_0603_1608Metric                               126.3500   -75.0500  -90.0000  top
+RV7       10k                           Potentiometer_Runtron_RM-065_Vertical           173.0500   -71.4600    0.0000  top
+SW1       SW_Rotary_1x4_MP              Rotary_Switch_3_Pole_4_Position_ALPHA_SR2511F   159.8500  -131.4500  180.0000  top
+SW2       SW_Push_SPDT                  2_Pin_FTSW                                      123.0500  -117.2500   90.0000  top
+SW3       SW_Push_SPDT                  2_Pin_FTSW                                      123.0500  -123.3500   90.0000  top
+SW4       SW_Push_SPDT                  2_Pin_FTSW                                      122.9500  -129.7500   90.0000  top
+U2        LM78L05_TO92                  TO-92_Inline_Wide                               170.9900   -75.7000  180.0000  top
+U3        OPA2134                       SOIC-8_3.9x4.9mm_P1.27mm                        165.7500   -93.9500  -90.0000  top
+## End
